@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101116"><meta name="color-scheme" content="dark">
+<meta name="description" content="HFlix personal cinema library and discovery.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://image.tmdb.org data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>HFlix — Your cinema</title><link rel="icon" href="assets/logo.svg"><link rel="stylesheet" href="css/app.css?v=2.0.0">
+<script defer src="js/config.js?v=2.0.0"></script><script defer src="js/data.js?v=2.0.0"></script><script defer src="js/app.js?v=2.0.0"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top-inner">
+<a href="#home" class="brand"><img src="assets/logo.svg" width="38" height="38" alt=""><span>H<span>Flix</span></span></a>
+<nav class="desktop" aria-label="Main navigation"><a href="#home" data-nav="home"><svg><use href="assets/icons.svg#home"/></svg>Home</a><a href="#explore" data-nav="explore"><svg><use href="assets/icons.svg#compass"/></svg>Explore</a><a href="#history" data-nav="history"><svg><use href="assets/icons.svg#history"/></svg>Watch history</a></nav>
+<div class="top-actions"><form id="search-form" role="search"><svg><use href="assets/icons.svg#search"/></svg><input id="search" type="search" placeholder="Search titles…" aria-label="Search movies, series and anime" maxlength="120" autocomplete="off"><button id="search-clear" type="button" aria-label="Clear search" hidden>×</button></form><a href="#settings" class="top-icon" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24"><path d="M12 2v4m0 12v4M2 12h4m12 0h4M5 5l3 3m8 8 3 3m0-14-3 3m-8 8-3 3"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></a><a href="#help" class="top-icon help-icon" aria-label="Help"><svg><use href="assets/icons.svg#help"/></svg></a></div>
+</div></header>
+<main id="main" tabindex="-1" aria-busy="true"><div class="page"><div class="skeleton hero-skeleton"></div></div></main>
+<nav class="mobile" aria-label="Main navigation"><a href="#home" data-nav="home"><svg><use href="assets/icons.svg#home"/></svg><span>Home</span></a><a href="#explore" data-nav="explore"><svg><use href="assets/icons.svg#compass"/></svg><span>Explore</span></a><a href="#history" data-nav="history"><svg><use href="assets/icons.svg#history"/></svg><span>History</span></a></nav>
+<footer><span>HFlix · Personal cinema</span><a href="#settings">Settings</a><a href="#help">Help &amp; support</a><a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">Metadata by TMDB</a></footer>
+<div id="toast" role="status" aria-live="polite" hidden></div><noscript>Enable JavaScript to use HFlix.</noscript>
+</body></html>
